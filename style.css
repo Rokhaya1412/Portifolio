@@ -1,0 +1,497 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    align-items: center;
+
+}
+
+
+.bottom {
+    background-color: maroon;
+}
+
+/* body{
+    margin: auto;
+} */
+
+.premier {
+    display: flex;
+    gap: 10vh;
+    justify-content: flex-end;
+    margin-bottom: 20vh;
+    justify-content: end;
+    text-align: right;
+    padding-left: 70px;
+    margin-right: 40px;
+
+
+}
+
+.trait {
+    width: 100%;
+    margin: auto;
+
+}
+
+
+
+.text-content {
+    width: 50%;
+
+    /*margin-top: 9px;
+    margin-left: 170px;*/
+
+
+
+}
+
+.bouton {
+    background-color: red;
+    color: beige;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 40%;
+    height: 10%;
+    /*margin-top: 50px;*/
+    margin-bottom: 30px;
+
+}
+
+.photo {
+    border-radius: 80%;
+    width: 200px;
+    height: 200px;
+    margin-right: -150px;
+    position: relative;
+    overflow: hidden;
+
+
+}
+
+
+
+.espace {
+    display: flex;
+    gap: 20vh;
+    padding-left: 20vh;
+    margin-bottom: 10px;
+}
+
+.séparation {
+
+    display: flex;
+    justify-content: center;
+    padding-top: 0px;
+    padding-bottom: 20px;
+    margin-top: 30px;
+    /*margin-left: -100px;
+    margin-right: -100px;*/
+    width: 100%;
+    gap: 10px;
+    text-align: left;
+    background-color: #edf7fa
+}
+
+.gauche {
+
+    width: 40%;
+}
+
+.droite2 {
+
+    width: 40%;
+}
+
+.quadrilatéres {
+
+    /* margin-top: 10px;*/
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+
+    /*align-items: center;*/
+    /*margin-bottom: 20px;*/
+    /*margin-left: 110px;*/
+    /*justify-content: center;*/
+    width: 80%;
+    margin: auto;
+
+
+}
+
+
+.un {
+    width: 50%;
+}
+
+
+.st {
+    padding: 20px 0 0 0;
+    justify-content: center;
+    width: 100%;
+}
+
+.rd {
+    display: flex;
+}
+
+.chiffrelettre {
+    display: flex;
+    gap: 15vh;
+    padding: 20px 0;
+}
+
+.espace {
+    gap: 130vh;
+    padding-right: 5vh;
+    padding-left: 5vh;
+}
+
+#recentPost {
+    margin-bottom: 8px;
+}
+
+.vingt {
+    background-color: black;
+    color: aliceblue;
+    border-radius: 100vh;
+    width: 10%;
+    height: 10%;
+    text-align: center;
+}
+
+.nd {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+
+}
+
+.dn {
+    margin-bottom: -20px;
+
+}
+
+.unprime {
+    display: flex;
+}
+
+.huit {
+    background-color: black;
+    color: aliceblue;
+    border-radius: 100vh;
+    width: 7%;
+    height: 8%;
+    padding-right: 1vh;
+    text-align: center;
+}
+
+.huitdeux {
+    background-color: black;
+    color: aliceblue;
+    border-radius: 100vh;
+    width: 7%;
+    height: 8%;
+    padding-right: 1vh;
+    text-align: center;
+}
+
+.th {
+    display: flex;
+}
+
+.chiffrelettreth {
+    display: flex;
+    gap: 10vh;
+}
+
+.dernier {
+    padding-left: 5vh;
+}
+
+
+
+.espacement {
+    text-align: center;
+}
+
+.reseaux {
+
+    display: flex;
+    margin-top: 70px;
+
+    gap: 30px;
+    text-align: center;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.imge {
+    width: 25px;
+    height: 25px;
+    border-radius: 20%;
+    margin-top: 5vh;
+}
+
+.body {
+    margin: 0px;
+}
+
+.boximage {
+    width: 200px;
+    height: 150px;
+    border-radius: 5%;
+}
+
+.presentation {
+    /*padding-bottom: 5vh;
+    padding-left: 10vh;*/
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    /*align-items: center;*/
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    justify-content: center;
+    
+
+}
+
+.view {
+    text-align: right;
+    color: royalblue;
+    margin-left: 50px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+
+
+
+}
+
+.espacement {
+    display: flex;
+    justify-content: center;
+}
+
+.couleur {
+    color: gray;
+}
+
+.blanche {
+    background-color: white;
+
+
+    margin-top: 5px;
+    padding: 20px;
+
+}
+
+.posts {
+    margin-top: 20px;
+    background-color: coral;
+}
+
+.separationgauche {
+    background-color: white;
+
+    width: 255px;
+    height: 250px;
+}
+
+.espacepost {
+    padding-bottom: 10px;
+    padding-top: 10px;
+
+}
+
+.paragraphe {
+    margin-top: 26px;
+}
+
+.largeur {
+
+    margin: auto;
+}
+
+.image-content {
+    position: relative;
+    width: 300px;
+    height: 250px;
+
+    margin-bottom: 10px;
+
+
+}
+
+.portrait {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    z-index: 3;
+    border-radius: 200px;
+    left: 30px;
+}
+
+.photobleu {
+    position: absolute;
+    width: 250px;
+    height: 260px;
+    z-index: 1;
+    border-radius: 200px;
+
+    left: 20px;
+    opacity: 0.1;
+}
+
+
+.reseaux {
+    gap: 15px;
+}
+
+.imge {
+    width: 20px;
+    height: 20px;
+}
+
+@media (max-width:760px) {
+    .bouton {
+        margin: auto;
+        margin-bottom: 50px;
+
+    }
+
+    .presentation {
+        justify-content: center;
+        flex-direction: column-reverse;
+        margin: auto;
+        align-items: center;
+        /* Commentaire */
+
+    }
+
+    .text-content {
+        margin: 0;
+        text-align: center;
+    }
+
+    .séparation {
+        flex-direction: column;
+        /*justify-content: center;*/
+        /*align-items: center;*/
+        gap: 15px;
+        margin: auto;
+        /*width: 100%;*/
+        margin: auto;
+        display: flex;
+        /*padding-left:5vh ;
+        padding-right:5vh;*/
+    }
+
+    .view {
+        display: none;
+    }
+
+    .supprimer {
+        display: none;
+    }
+
+    .gauche {
+        margin-left: 0px;
+
+    }
+
+    .blanche {
+        width: 100%;
+        border-radius: 3px;
+    }
+
+    .quadrilatéres {
+        display: flex;
+        flex-direction: column;
+        /*margin: auto;*/
+        /*justify-content: center;*/
+        width: 100%;
+        margin: auto;
+    }
+
+    .nd {
+        flex-direction: column;
+        width: 50%;
+
+
+    }
+
+    .paragraphe {
+        text-align: justify;
+        width: 5;
+
+    }
+
+    .boximage {
+        align-self: center;
+        width: 90%;
+        border-radius: 3px;
+        height: 230px;
+        /* padding-right:3vh;
+    padding-left: 25vh; */
+
+
+    }
+
+    .body {
+        display: flex;
+        justify-content: center;
+        padding: auto;
+        margin: auto;
+        margin-left: 10px;
+        margin-left: 10px;
+    }
+
+    .st p {
+        margin: auto;
+        text-align: center;
+    }
+
+    .st {
+
+        width: 100%;
+    }
+
+    .vingt {
+        background-color: black;
+        color: aliceblue;
+        border-radius: 100vh;
+        width: 30%;
+        height: 10%;
+        text-align: center;
+    }
+
+    .bouton {
+        height: 30px;
+        width: 60%;
+    }
+
+    .un {
+        width: 349px;
+    }
+
+    .espacepost {
+        padding-left: 90px;
+    }
+
+    .trait {
+        width: 349px;
+    }
+
+    .image-content {
+        padding-top: 60px;
+
+    }
+
+
+
+}
